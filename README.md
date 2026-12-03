@@ -23,4 +23,4 @@ Use Google Colab or Python with pandas, numpy, matplotlib, seaborn, scikit-learn
 - [Full reading list and original project references](Reference%20Materials/README.md).
 
 ## Attribution
-Original project: https://github.com/oliviapang/DS4002_Project_1. Repository organization inspired by https://github.com/vivianjjiang/CS3-DS4002-HateSpeech. Consult the original MIT license for code reuse and the dataset's separate terms before redistribution.
+Original project: https://github.com/oliviapang/DS4002_Project_1. Consult the original MIT license for code reuse and the dataset's separate terms before redistribution.
